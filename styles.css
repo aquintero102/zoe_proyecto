@@ -1,0 +1,421 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f0ea;
+  color: #1f1f1f;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* HEADER */
+
+.header {
+  height: 80px;
+  padding: 0 50px;
+  background-color: #f2f0ea;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #d8d4ca;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.logo-icon {
+  width: 35px;
+  height: 35px;
+  background-color: #1f1f1f;
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+}
+
+.nav {
+  display: flex;
+  gap: 35px;
+  font-size: 15px;
+  text-transform: lowercase;
+}
+
+.nav a:hover {
+  opacity: 0.6;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* HERO INICIO */
+
+.hero {
+  min-height: calc(100vh - 80px);
+  background-image: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.25)),
+  url("https://picsum.photos/1600/900?random=30");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  color: white;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 90px;
+  letter-spacing: 8px;
+  font-weight: 400;
+}
+
+.hero-content p {
+  font-size: 22px;
+  margin: 10px 0 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border: 1px solid currentColor;
+  border-radius: 30px;
+  font-size: 14px;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #1f1f1f;
+  color: white;
+}
+
+.btn-light:hover {
+  background-color: white;
+  color: #1f1f1f;
+}
+
+/* INICIO */
+
+.intro {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.intro > p {
+  font-size: 24px;
+  margin-bottom: 50px;
+}
+
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.preview-grid article {
+  background-color: white;
+}
+
+.preview-grid img {
+  height: 280px;
+}
+
+.preview-grid h3 {
+  padding: 20px;
+  font-weight: 400;
+  text-transform: lowercase;
+}
+
+.banner {
+  min-height: 300px;
+  background-color: #1f1f1f;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  text-align: center;
+  padding: 40px;
+}
+
+.banner p {
+  font-size: 26px;
+}
+
+/* HERO PÁGINAS */
+
+.page-hero {
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 60px;
+}
+
+.page-hero h1 {
+  font-size: 64px;
+  letter-spacing: 4px;
+  font-weight: 400;
+}
+
+.page-hero p {
+  font-size: 22px;
+  margin-top: 10px;
+}
+
+.estudio-hero {
+  background-image: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
+  url("https://picsum.photos/1600/700?random=31");
+}
+
+.trabajo-hero {
+  background-image: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
+  url("https://picsum.photos/1600/700?random=32");
+}
+
+/* ESTUDIO */
+
+.team {
+  padding: 80px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+}
+
+.member {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.member.reverse {
+  flex-direction: row-reverse;
+}
+
+.member img {
+  width: 320px;
+  height: 320px;
+}
+
+.member div {
+  max-width: 600px;
+}
+
+.member h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.member p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* TRABAJO */
+
+.projects-section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.projects-section h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+  font-weight: 400;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.project-card {
+  background-color: white;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-card img {
+  height: 330px;
+}
+
+.project-card h3 {
+  padding: 20px;
+  font-size: 20px;
+  font-weight: 400;
+  text-transform: lowercase;
+}
+
+/* DETALLE PROYECTO */
+
+.project-detail {
+  padding: 90px 60px;
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.project-info {
+  position: sticky;
+  top: 120px;
+}
+
+.project-info h1 {
+  font-size: 48px;
+  font-weight: 400;
+  margin-bottom: 25px;
+}
+
+.project-info p {
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.project-gallery img {
+  height: 520px;
+}
+
+/* CONTACTO */
+
+.contact-page {
+  min-height: calc(100vh - 160px);
+  padding: 100px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-page h1 {
+  font-size: 70px;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+.contact-info {
+  font-size: 24px;
+  line-height: 2;
+}
+
+/* FOOTER */
+
+.footer {
+  min-height: 80px;
+  padding: 25px 50px;
+  background-color: #1f1f1f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social {
+  display: flex;
+  gap: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .header {
+    padding: 0 25px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 100%;
+    background-color: #f2f0ea;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+    display: none;
+    border-bottom: 1px solid #d8d4ca;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .hero-content h1 {
+    font-size: 58px;
+  }
+
+  .preview-grid,
+  .projects-grid,
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .member,
+  .member.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .project-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .project-info {
+    position: static;
+  }
+
+  .page-hero {
+    padding: 35px;
+  }
+
+  .page-hero h1 {
+    font-size: 44px;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
